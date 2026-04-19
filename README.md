@@ -1,2 +1,2 @@
 # password-strength-checker-python
-Python-based password strength checker that evaluates security using conditions like length, digits, uppercase, and symbols.
+This project is a Python program that checks password strength based on security rules.
